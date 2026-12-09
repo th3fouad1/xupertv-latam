@@ -33,16 +33,16 @@
       "watch_now_blocked_countries": ["US", "IN"]
     },
     "ads": {
-      "show_ads": false,
+      "show_ads": true,
       "show_banner": true,
       "show_interstitial": true,
       "show_native": true,
       "show_app_open": true,
       "interstitial_click_interval": 2,
-      "banner_id": "ca-app-pub-3940256099942544/6300978111",
-      "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-      "native_id": "ca-app-pub-3940256099942544/2247696110",
-      "app_open_id": "ca-app-pub-3940256099942544/9257395921"
+      "banner_id": "ca-app-pub-5328735289575157/5749343947",
+      "interstitial_id": "ca-app-pub-5328735289575157/9497017265",
+      "native_id": "ca-app-pub-5328735289575157/2085431107",
+      "app_open_id": "ca-app-pub-5328735289575157/1689524488"
     },
     "content_urls": {
       "movies_url": "https://raw.githubusercontent.com/th3fouad1/xupertv-latam/refs/heads/main/movies.json",
